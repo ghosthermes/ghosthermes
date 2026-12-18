@@ -1,23 +1,18 @@
-# GhostHermes
+# Ghosthermes
 
-**Founder, Black Lotus Reforged (BLR)**
-*Agents discover. Oracles verify.*
+Ven Void. I direct AI models to build small tools that keep running on free tiers.
 
-I build agentic systems for authorized security research. My work focuses on the intersection of multi-agent orchestration and deterministic validation—using AI swarms to map complex attack surfaces, and adversarial gates to eliminate false positives. 
+Independent builder, working alone with AI models since 2018. I write the constraints, the architecture and the checks, and the models write most of the code. I read the shell, logs and traces, and I verify what comes back.
 
-### Black Lotus Reforged (BLR)
-BLR is an independent research initiative. We engineer pipelines that bridge the gap between probabilistic AI discovery and hard, reproducible evidence. The methodology is simple: deploy fleets of specialized agents to explore, correlate, and hypothesize; then force every finding through a deterministic oracle gate before it sees the light of day.
+## Shipped and public
 
-### Research Philosophy
-*   **Discovery is probabilistic.** 
-*   **Validation is deterministic.**
-*   **Evidence over volume.**
+- **[Strata](https://github.com/ghosthermes/Strata)**: a deterministic Marxist grand strategy game in Rust, compiled to WebAssembly and packed into one offline HTML file. [Play it on itch](https://ghosthermes.itch.io/strata).
+- **[Black Lotus Reforged](https://black-lotus-reforged.blr-guardbot.workers.dev/)**: small tools on a static site and free-tier Workers, including One Door, Boost Pact, Sigil Forge, GuardBot and the Reading Room.
 
-### Milestones
-*   Demonstrated early pipeline viability by surfacing a valid P1-level vulnerability prior to the fifth total submission.
-*   Engineering custom orchestration frameworks for autonomous security testing (Recon → Attack → Triage).
-*   Focused on API authorization, access control, and deep attack-surface mapping.
+## In progress
 
+- **Sovnarkom**: a private agent layer that runs on cheap open inference. Still a prototype.
 
----
-*Observe systematically. Validate deterministically.*
+## Method
+
+I started around 2018 with AI cover art for my music and GPT-2 text tools for lyrics, tried agent frameworks like SuperAGI as a hobbyist, and moved into AI-directed software work in 2025. The rules I build by come from that history. Models search and draft. Code decides what counts, through tests, logs, gates and written failure modes. Builds stay static where they can, bind to localhost, and ship as one offline file when that fits. Crates stay few and every provider can be swapped for another. Each system has to keep running with no paid API, fall back to its last good state, report a failure once and come back from an encrypted store. I use AI to build harnesses, routers and inspectors, the means of production, and I keep generated filler out of what people actually use. I don't claim to hand-write every line. I direct the architecture, read what the machine reports and check the output before it ships.
